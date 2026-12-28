@@ -1,3 +1,5 @@
+> 本仓库是 [luoyesiqiu/dpt-shell](https://github.com/luoyesiqiu/dpt-shell) 的 fork，保留上游代码与文档；本地新增的 dpt-shell 加固 APK 静态分析笔记见 [NOTES.md](NOTES.md)，发布工作流也有本地调整。以下为上游中文说明。
+
 # dpt-shell
 
 [![](https://img.shields.io/github/license/luoyesiqiu/dpt-shell)](https://github.com/luoyesiqiu/dpt-shell/blob/main/LICENSE) [![](https://img.shields.io/github/downloads/luoyesiqiu/dpt-shell/total?color=blue)](https://github.com/luoyesiqiu/dpt-shell/releases/latest) [![](https://img.shields.io/github/issues-raw/luoyesiqiu/dpt-shell?color=red)](https://github.com/luoyesiqiu/dpt-shell/issues) ![](https://img.shields.io/badge/Android-5.0%2B-brightgreen)
